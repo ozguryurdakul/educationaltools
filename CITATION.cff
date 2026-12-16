@@ -1,0 +1,92 @@
+cff-version: 1.2.0
+message: "If you use these tools, please cite the tool you used as below (see references)."
+type: software
+title: "Educational Tools: Web-based tools for structural engineering education"
+date-released: "2026-12-16"
+authors:
+  - family-names: "Yurdakul"
+    given-names: "Özgür"
+    affiliation: "Faculty of Transport Engineering, University of Pardubice"
+license: MIT
+repository-code: "https://github.com/ozguryurdakul/educationaltools"
+url: "https://ozguryurdakul.github.io/educationaltools/"
+abstract: >-
+  A collection of browser-based tools for structural engineering education,
+  each a single HTML page that runs entirely in the web browser.
+  Mander_MomentCurvature_NM computes the confined concrete model of Mander,
+  Priestley and Park (1988), the fibre-section moment-curvature response and
+  the N-M interaction diagram of rectangular and circular reinforced concrete
+  sections; it agrees with the reference MATLAB implementation to machine
+  precision and was validated against XTRACT. CompositeSectionGUI computes the
+  area, centroid, moments of inertia, principal axes, section moduli and
+  Mohr's circle of composite cross-sections built from standard shapes, steel
+  profiles and custom polygons. FrameAnalysisGUI performs linear-elastic
+  static analysis of plane frames by the direct stiffness method. Developed
+  with funding from the Technology Agency of the Czech Republic (SIGMA
+  Programme, M.ERA-NET Cofund), project No. TQ05000005.
+keywords:
+  - structural engineering education
+  - confined concrete
+  - Mander model
+  - moment-curvature
+  - N-M interaction
+  - reinforced concrete
+  - cross-section properties
+  - direct stiffness method
+  - frame analysis
+references:
+  - type: software
+    title: "Mander_MomentCurvature_NM: A web-based confined concrete, moment-curvature and N-M interaction tool"
+    version: "1.0"
+    date-released: "2026-12-16"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    license: MIT
+    repository-code: "https://github.com/ozguryurdakul/educationaltools"
+    url: "https://ozguryurdakul.github.io/educationaltools/Mander_MomentCurvature_NM.html"
+  - type: manual
+    title: "Mander_MomentCurvature_NM v1.0 — User Guide"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    year: 2026
+    url: "https://github.com/ozguryurdakul/educationaltools/blob/main/Mander_MomentCurvature_NM_UserGuide.pdf"
+  - type: manual
+    title: "Mander_MomentCurvature_NM v1.0 — Technical Documentation"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    year: 2026
+    url: "https://github.com/ozguryurdakul/educationaltools/blob/main/Mander_MomentCurvature_NM_TechnicalDocumentation.pdf"
+  - type: report
+    title: "Mander_MomentCurvature_NM v1.0 — Verification Report"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    year: 2026
+    url: "https://github.com/ozguryurdakul/educationaltools/blob/main/Mander_MomentCurvature_NM_VerificationReport.pdf"
+  - type: software
+    title: "CompositeSectionGUI: A web-based composite cross-section analyzer"
+    version: "1.3"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    license: MIT
+    repository-code: "https://github.com/ozguryurdakul/educationaltools"
+    url: "https://ozguryurdakul.github.io/educationaltools/CompositeSectionGUI.html"
+  - type: software
+    title: "FrameAnalysisGUI: A web-based 2D frame analysis tool (DSM)"
+    version: "4.0"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    license: MIT
+    repository-code: "https://github.com/ozguryurdakul/educationaltools"
+    url: "https://ozguryurdakul.github.io/educationaltools/FrameAnalysisGUI.html"
